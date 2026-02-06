@@ -1,0 +1,48 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.main {
+  min-height: calc(100vh - 64px); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+#section-login {
+  width: 420px;
+  max-width: 100%;
+  border-radius: 8px;
+  border: 1px solid #000;
+  padding: 16px 20px;
+  background: #fff;
+}
+
+.btn-entrar {
+  background: linear-gradient(to bottom, #1976D2, #311B92);
+  border: none;
+  color: #ffffff;
+
+  font-weight: 400;
+  border-radius: 8px;
+
+  transition: filter 0.2s ease, transform 0.15s ease;
+}
+
+.btn-entrar:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.btn-entrar:active {
+  transform: translateY(0);
+  filter: brightness(0.95);
+}

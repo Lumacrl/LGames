@@ -1,0 +1,34 @@
+.menu-toolbar {
+  background: linear-gradient(to bottom, #1976D2, #311B92);
+  color: #ffffff;
+}
+
+.menu-item {
+  color: #ffffff;
+  margin-left: 16px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.menu-item a {
+  all: unset;          
+  cursor: pointer;     
+  color: #ffffff;      
+}
+
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+span {
+  padding: 10px;
+}
+
+.menu-logo {
+  max-height: 24px;
+  width: auto;
+  display: block;
+}
+
